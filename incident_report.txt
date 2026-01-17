@@ -1,0 +1,13 @@
+SECURITY INCIDENT REPORT
+=========================
+
+IP Address: 203.0.113.45
+Attack Type: Brute Force Attack
+Severity: High
+Failed Attempts: 5
+Users Targeted: guest, admin, test, root
+Attack Duration: 0.5 minutes
+
+Recommended Action:
+Block IP, enable MFA, review firewall rules
+----------------------------------------

@@ -37,18 +37,20 @@ LogSentinel/
 
 ---
 
-👨‍💻 Author
-
-Dhriti Prasad
-
-⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub!
-
----
-
 ## ▶ How to Run the Project
 
 ### 1️⃣ Install Dependencies
 ```bash
 pip install -r requirements.txt
+
+---
+
+👨‍💻 Author
+
+Dhriti Prasad
+
+---
+
+⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub!
